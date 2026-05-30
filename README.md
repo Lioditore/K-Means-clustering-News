@@ -32,6 +32,8 @@ Sumber Dataset :
 
 > 🌐 **Dataset Source:** [Rishabh Misra Publications](https://rishabhmisra.github.io/publications)
 
+>🌐 **Dataset dowload via Gdrive:** [Google Drive](https://rishabhmisra.github.io/publications)
+
 ### BibTeX Format (Untuk LaTeX)
 ```bibtex
 @article{misra2022news,
