@@ -32,7 +32,7 @@ Sumber Dataset :
 
 > 🌐 **Dataset Source:** [Rishabh Misra Publications](https://rishabhmisra.github.io/publications)
 
->🌐 **Dataset dowload via Gdrive:** [Google Drive](https://rishabhmisra.github.io/publications)
+>🌐 **Dataset dowload via Gdrive:** [Google Drive](https://drive.google.com/file/d/1bu6d8lmHvVe0eB_smGOTuuCEwF2dLzc8/view?usp=drive_link)
 
 ### BibTeX Format (Untuk LaTeX)
 ```bibtex
